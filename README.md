@@ -68,4 +68,3 @@ java Abstract.Main
 ---
 
 
-Do you want me to do that?
