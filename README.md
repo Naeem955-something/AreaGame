@@ -9,6 +9,18 @@ A **Java console application** to calculate **areas of different shapes** (Recta
 
 <video src="https://github.com/Naeem955-something/AreaGame/raw/main/media/AreaGame_Showcase.mp4" controls preload="metadata" width="600"></video>
 
+FORM-A-IMAGE:
+
+![](https://github.com/user-attachments/assets/c4d183b0-2e7d-4dd5-b2cf-08cd70eb4b1b)
+
+FORM-B-BARE:
+
+https://github.com/user-attachments/assets/c4d183b0-2e7d-4dd5-b2cf-08cd70eb4b1b
+
+FORM-C-LINK:
+
+[Watch the full demo](https://github.com/user-attachments/assets/c4d183b0-2e7d-4dd5-b2cf-08cd70eb4b1b)
+
 ▶️ **[Watch the full demo video (≈2 min, AI-narrated)](media/AreaGame_Showcase.mp4)**
 
 ---
