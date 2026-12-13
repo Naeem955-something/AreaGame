@@ -7,7 +7,7 @@ A **Java console application** to calculate **areas of different shapes** (Recta
 
 ## 🎬 Demo Video
 
-[![▶ Watch the full demo video](media/AreaGame_poster.png)](media/AreaGame_Showcase.mp4)
+![AreaGame demo preview](media/AreaGame_demo.gif)
 
 ▶️ **[Watch the full demo video (≈2 min, AI-narrated)](media/AreaGame_Showcase.mp4)**
 
